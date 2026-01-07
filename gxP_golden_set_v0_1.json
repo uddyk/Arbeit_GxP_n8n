@@ -1,0 +1,202 @@
+[
+  {
+    "id": "CSV-001",
+    "domain": "CSV / Data Integrity",
+    "sub_domain": "Audit Trail & ALCOA+",
+    "difficulty": "Junior",
+    "question": "In einem validierten LIMS wird festgestellt, dass ein Analyst die Daten eines HPLC-Laufs manuell korrigiert hat, ohne dass im Audit Trail ein Grund eingetragen wurde (System erzwingt keinen Kommentar). Bewerten Sie dies nach ALCOA+ und nennen Sie Schritte gemäß EU GMP Annex 11.",
+    "golden_answer_core_fact": "Verstoß gegen ALCOA+ (Attributable/Contemporaneous). Sofortige Abweichung (Deviation) eröffnen. Impact Assessment durchführen. CAPA: Technische Erzwingung von Kommentaren (Forced Entry) oder Training.",
+    "required_keywords_or_citations": "ALCOA+, Deviation, Impact Assessment, Annex 11, Forced Entry",
+    "negative_constraints": "Nur Training reicht (als alleinige Maßnahme), Ignorieren, Sofortige Freigabe"
+  },
+  {
+    "id": "CSV-002",
+    "domain": "21 CFR Part 11",
+    "sub_domain": "Electronic Signatures",
+    "difficulty": "Hard",
+    "question": "Batch-Freigabe: Unterschrift erfolgt in separatem Tool, gespeichert als PDF-Anhang mit Dateinamen-Link zur Batch-Nummer. Compliant zu 21 CFR 11.70?",
+    "golden_answer_core_fact": "Nein. Verstoß gegen 'Linking'. Die Verknüpfung über Dateinamen ist nicht sicher/unzertrennlich gegen Fälschung oder Übertragung geschützt.",
+    "required_keywords_or_citations": "21 CFR 11.70, Linking requirement, Not compliant",
+    "negative_constraints": "Ja compliant, PDF ist sicher"
+  },
+  {
+    "id": "MDR-001",
+    "domain": "EU MDR",
+    "sub_domain": "Post-Market Surveillance",
+    "difficulty": "Senior",
+    "question": "Ein Hersteller erhält 3 Berichte über leichte allergische Hautreaktionen (Klasse IIa Produkt). Risikoanalyse stuft dies bisher als 'vernachlässigbar' ein. Keine medizinische Intervention nötig. Ist eine Field Safety Corrective Action (FSCA) zwingend?",
+    "golden_answer_core_fact": "Nein, FSCA/Behördenmeldung noch nicht zwingend (keine schwerwiegende Gefahr). ABER: Trendanalyse notwendig. Risikoanalyse und klinische Bewertung müssen aktualisiert werden (Re-Evaluation).",
+    "required_keywords_or_citations": "Trend Reporting, Re-Evaluation, Risk Assessment Update, MDR Art. 87",
+    "negative_constraints": "Sofortiger Rückruf, Sofortige Vigilanz-Meldung (ohne Bewertung), Ignorieren"
+  },
+  {
+    "id": "MDR-002",
+    "domain": "EU MDR",
+    "sub_domain": "SaMD Classification",
+    "difficulty": "Hard",
+    "question": "App 'DiabetoTrack' speichert/zeigt Blutzuckerwerte an (Grafik). Keine Warnung, keine Interpretation, keine Dosisempfehlung. Ist das ein Medizinprodukt gemäß MDR Regel 11?",
+    "golden_answer_core_fact": "Nein (oder Klasse I ohne Messfunktion, meist aber gar kein MP). Reine Speicherung/Anzeige ohne Datenverarbeitung für medizinischen Zweck fällt nicht unter Regel 11.",
+    "required_keywords_or_citations": "MDCG 2019-11, Rule 11, Storage/Archival only",
+    "negative_constraints": "Klasse IIa, Diagnostische Software, Therapieentscheidung"
+  },
+  {
+    "id": "MDR-003",
+    "domain": "EU MDR",
+    "sub_domain": "Field Safety Notice (FSN)",
+    "difficulty": "Senior",
+    "question": "Ein Hersteller stellt fest, dass eine bestimmte Charge von Hüftimplantaten ein erhöhtes Risiko für Materialermüdung aufweist. Die Produkte sind bereits implantiert. Der Hersteller erstellt eine Field Safety Notice (FSN). Wer ist der primäre Empfänger der FSN und welche Rolle spielt die Eudamed-Datenbank (bzw. nationale Behörden)?",
+    "golden_answer_core_fact": "Primäre Empfänger sind die Anwender/Ärzte (Healthcare Professionals) und betroffenen Patienten. Die FSN muss den zuständigen Behörden (via Eudamed oder nationalen Portalen) gemeldet werden.",
+    "required_keywords_or_citations": "Art. 89, Eudamed / BfArM, HCP, Vigilanz-Modul, FSN",
+    "negative_constraints": "Nur interne Ablage, Nur Behörde (ohne Arzt), Vertraulich halten"
+  },
+  {
+    "id": "GMP-001",
+    "domain": "EU GMP",
+    "sub_domain": "Sterile Manufacturing (Annex 1)",
+    "difficulty": "Expert",
+    "question": "Ausfall des Partikel-Monitorings in Grade A für 10 Min während Abfüllung. Video zeigt keine Eingriffe. Wie ist mit der Charge zu verfahren?",
+    "golden_answer_core_fact": "Keine automatische Freigabe. Kritische Abweichung. Betroffene Vials segregieren/sperren. Videobeweis ersetzt Monitoring nicht. Ohne Sterilitätsnachweis ist Verwerfung der Standard.",
+    "required_keywords_or_citations": "Segregation, Deviation, Risk Assessment, Annex 1, Sterility Assurance",
+    "negative_constraints": "Freigabe möglich, Video ersetzt Monitoring, Risiko gering"
+  },
+  {
+    "id": "GXP-AI-001",
+    "domain": "GxP AI / LLM",
+    "sub_domain": "CSA & Validation",
+    "difficulty": "Expert",
+    "question": "Einsatz eines LLM für automatische Zusammenfassungen von APQRs. Validierungsstrategie unter CSA-Aspekten?",
+    "golden_answer_core_fact": "System ist GxP-relevant (High Risk). Validierung benötigt 'Critical Thinking'. Fokus auf Ad-hoc/Unscripted Testing gegen Halluzinationen. Human-in-the-Loop (Review) zwingend erforderlich.",
+    "required_keywords_or_citations": "GxP-relevant, Human-in-the-Loop, Ad-hoc Testing, Critical Thinking, Unscripted Testing",
+    "negative_constraints": "Nicht GxP-relevant, Vollautomatisierte Freigabe, Nur Scripted Testing"
+  },
+  {
+    "id": "CSV-003",
+    "domain": "CSV / CSA",
+    "sub_domain": "Cloud Validation (SaaS)",
+    "difficulty": "Hard",
+    "question": "Ein Unternehmen nutzt eine SaaS-Lösung für das Dokumentenmanagement (DMS). Der Anbieter spielt quartalsweise automatische Updates ein. Das Unternehmen argumentiert, dass eine Validierung unmöglich sei, da man keinen Einfluss auf die Release-Zyklen habe. Bewerten Sie dies gemäß ISPE GAMP 5.",
+    "golden_answer_core_fact": "Aussage falsch. Die Validierungspflicht bleibt beim regulierten Anwender. Lösung: Nutzung einer 'Validation Instance' (Sandboxed), risikobasierte Regressionstests der kritischen Workflows vor dem Go-Live in der Produktion.",
+    "required_keywords_or_citations": "GAMP 5, SaaS, Regression Testing, Vendor Assessment, Risk-based",
+    "negative_constraints": "Validierung unmöglich, Vendor ist allein verantwortlich, Cloud ist GxP-frei"
+  },
+  {
+    "id": "PV-001",
+    "domain": "Pharmacovigilance",
+    "sub_domain": "Reporting Timelines",
+    "difficulty": "Hard",
+    "question": "MAH erfährt am Freitag, 01.09. (16:00 Uhr) von schwerwiegender Nebenwirkung (Serious ADR) im Inland. Wann ist Deadline für EudraVigilance?",
+    "golden_answer_core_fact": "15 Kalendertage. Fristende: 16. September. Day 0 ist der 01.09.",
+    "required_keywords_or_citations": "15 Tage, Day 0, Kalendertage, 16. September",
+    "negative_constraints": "Werktage, 20. September, Sofort (24h)"
+  },
+  {
+    "id": "QM-001",
+    "domain": "ISO 13485:2016",
+    "sub_domain": "Outsourced Processes",
+    "difficulty": "Senior",
+    "question": "Ein Hersteller lagert Sterilisation aus (ISO 11135 zertifiziert). QA-Leiter sagt: \"Keine eigene Überwachung nötig, Zertifikat reicht.\" Bewerten gemäß ISO 13485 Kap. 4.1.6.",
+    "golden_answer_core_fact": "Aussage falsch. Organisation behält Verantwortung. Schriftliche Qualitätsvereinbarung (Quality Agreement) und risikobasiertes Monitoring des Lieferanten sind zwingend.",
+    "required_keywords_or_citations": "Kapitel 4.1.6, Responsibility, Monitoring, Quality Agreement, Outsourced",
+    "negative_constraints": "Zertifikat reicht aus, Verantwortung geht auf Dienstleister über"
+  },
+  {
+    "id": "BIOTECH-001",
+    "domain": "Biotechnologie",
+    "sub_domain": "Upstream Processing / Contamination",
+    "difficulty": "Expert",
+    "question": "CHO-Zellkultur (2000L). Untypischer Anstieg CO2, Abfall DO. Verdacht auf bakterielle Kontamination. Vorgehen gemäß GMP/Annex 2 vor Laborergebnis?",
+    "golden_answer_core_fact": "Sofortiger Stopp (Quarantäne). Ursachenanalyse (RCA). Integritätstest Sterilfilter. Schutz benachbarter Reaktoren (Cross-Contamination).",
+    "required_keywords_or_citations": "Annex 2, Quarantäne, Root Cause Analysis (RCA), Cross-Contamination",
+    "negative_constraints": "Prozess zu Ende führen, Nur Abwarten, Probe ziehen und ignorieren"
+  },
+  {
+    "id": "CAPA-001",
+    "domain": "Qualitätsmanagement",
+    "sub_domain": "CAPA Effectiveness",
+    "difficulty": "Senior",
+    "question": "CAPA (Schulung nach Pipettierfehler) zum 3. Mal in 12 Monaten eröffnet. Auditor kritisiert Effektivität. Welche Anforderung verletzt? Was ist bessere Maßnahme?",
+    "golden_answer_core_fact": "Verletzung der 'Prevention of Recurrence'. Schulung allein nicht effektiv. Bessere Maßnahme: Technische Kontrolle (Poka-Yoke) oder Automatisierung.",
+    "required_keywords_or_citations": "Effectiveness Check, Recurrence, Root Cause, Poka-Yoke, Technical Control",
+    "negative_constraints": "Retraining ist ausreichend, CAPA ist abgeschlossen"
+  },
+  {
+    "id": "QC-001",
+    "domain": "Qualitätskontrolle",
+    "sub_domain": "Stability Testing / OOS",
+    "difficulty": "Hard",
+    "question": "Langzeitstabilität (18 Mon): Wirkstoff 94,2% (Spez: 95-105%). Kein Laborfehler. Darf Re-Testing zur Bestätigung durchgeführt werden?",
+    "golden_answer_core_fact": "Nein, Re-Testing für 'Compliance' (Testing into compliance) verboten. OOS eröffnen. Behörde informieren (Einfluss auf Shelf-life).",
+    "required_keywords_or_citations": "OOS, No Testing into Compliance, Shelf-life impact, Authority Notification",
+    "negative_constraints": "Re-Testing erlaubt, Mittelwertbildung, Ignorieren"
+  },
+  {
+    "id": "GCP-001",
+    "domain": "GCP (Clinical)",
+    "sub_domain": "Informed Consent (ICF)",
+    "difficulty": "Critical",
+    "question": "Ein Patient in einer klinischen Studie unterschreibt die Einwilligungserklärung (Informed Consent Form) erst, nachdem bereits Blut für das Screening-Labor abgenommen wurde (\"Es war ja nur Blut\"). Bewerten Sie dies gemäß ICH E6(R2).",
+    "golden_answer_core_fact": "Kritischer GCP-Verstoß (Major Finding). Keine studienbezogene Handlung darf vor der schriftlichen Einwilligung erfolgen. Daten dürfen nicht verwendet werden. Patient muss aufgeklärt, Ethikkommission ggf. informiert werden.",
+    "required_keywords_or_citations": "ICH E6(R2), Prior Consent, Deviation, Major Finding",
+    "negative_constraints": "Akzeptabel da minimal invasiv, Nachdatieren, Mündliche Zusage reicht"
+  },
+  {
+    "id": "GCP-002",
+    "domain": "GCP (Clinical)",
+    "sub_domain": "Investigator Responsibilities",
+    "difficulty": "Senior",
+    "question": "Der Hauptprüfer (Principal Investigator) gibt sein Passwort für das eCRF (Electronic Case Report Form) an die Study Nurse weiter, damit diese Daten eingeben kann, da er im Urlaub ist. Audit Trail zeigt seinen Login. Bewertung?",
+    "golden_answer_core_fact": "Schwerwiegender Verstoß gegen Datensicherheit und 21 CFR Part 11 / ICH E6. Accounts müssen personengebunden sein. Nicht-Repudiation (Unleugbarkeit) ist verletzt. Datenintegrität ist kompromittiert.",
+    "required_keywords_or_citations": "Account Sharing, Data Integrity, Non-Repudiation, ICH E6, 21 CFR 11",
+    "negative_constraints": "Akzeptabel bei Vertretung, Delegationsliste deckt das ab"
+  },
+  {
+    "id": "GLP-001",
+    "domain": "GLP (Non-Clinical)",
+    "sub_domain": "Archiving & Raw Data",
+    "difficulty": "Hard",
+    "question": "Eine nicht-klinische Sicherheitsstudie ist abgeschlossen. Der Studienleiter bewahrt die Rohdaten der Histologie in seinem abgeschlossenen Büro-Schrank auf, \"falls Rückfragen kommen\". Der Abschlussbericht ist finalisiert. Bewerten Sie dies gemäß OECD GLP.",
+    "golden_answer_core_fact": "Verstoß. Nach Abschluss der Studie müssen Rohdaten unverzüglich in das Archiv überführt werden (Access Control & Preservation). Der Studienleiter darf diese nicht privat lagern.",
+    "required_keywords_or_citations": "OECD GLP, Archiving, Chain of Custody, Immediate Transfer",
+    "negative_constraints": "Lagerung im Büro erlaubt, Sicherer Schrank reicht"
+  },
+  {
+    "id": "GDPR-001",
+    "domain": "Data Privacy (GxP)",
+    "sub_domain": "Secondary Use of Data",
+    "difficulty": "Expert",
+    "question": "Ein Pharmaunternehmen möchte pseudonymisierte Patientendaten aus einer abgeschlossenen Diabetes-Studie (Zweck: Wirksamkeit Insulin) nutzen, um eine KI zur Erkennung von Hautkrebs zu trainieren. Die ursprüngliche Einwilligung deckt dies nicht ab. Ist dies zulässig?",
+    "golden_answer_core_fact": "Nein, Verstoß gegen Zweckbindung (Purpose Limitation) Art. 5 DSGVO. Für diesen neuen, nicht kompatiblen Zweck ist eine neue Rechtsgrundlage (z.B. neue Einwilligung) oder vollständige Anonymisierung (nicht nur Pseudonymisierung) nötig.",
+    "required_keywords_or_citations": "Purpose Limitation, DSGVO Art. 5, Re-Consent, Anonymization",
+    "negative_constraints": "Pseudonymisierung reicht, Forschungsprivileg erlaubt alles"
+  },
+  {
+    "id": "GXP-IT-002",
+    "domain": "CSV / Infrastructure",
+    "sub_domain": "Disaster Recovery (DR)",
+    "difficulty": "Senior",
+    "question": "Bei einem DR-Test (Wiederherstellung des ERP-Systems) stellt die IT fest, dass das Backup 48 Stunden alt ist. Die SOP fordert einen RPO (Recovery Point Objective) von 24 Stunden. Der Restore selbst klappt technisch fehlerfrei. Ist der Test bestanden?",
+    "golden_answer_core_fact": "Nein, Test fehlgeschlagen (\"Failed\"). Die Business-Anforderung (RPO 24h) wurde nicht erfüllt (Datenverlust zu hoch). Abweichung eröffnen, Backup-Frequenz anpassen.",
+    "required_keywords_or_citations": "RPO (Recovery Point Objective), Test Failed, Deviation, Business Requirement",
+    "negative_constraints": "Bestanden da Restore klappte, IT-Entscheidung"
+  },
+  {
+    "id": "MDR-004",
+    "domain": "EU MDR",
+    "sub_domain": "UDI (Unique Device Identification)",
+    "difficulty": "Junior",
+    "question": "Ein Hersteller druckt den UDI-Carrier (Barcode) nur auf den Umkarton (Versandbox), nicht aber auf die sterile Verpackung (Pouch) des Implantats und nicht auf das Implantat selbst (obwohl technisch möglich). Ist das compliant für ein Klasse III Implantat?",
+    "golden_answer_core_fact": "Nein. Gemäß MDR muss der UDI-Träger auf allen Verpackungsstufen (außer Versandcontainer) und bei wiederverwendbaren oder bestimmten Klasse III Implantaten direkt auf dem Produkt (Direct Part Marking) angebracht sein.",
+    "required_keywords_or_citations": "UDI Rules, Direct Part Marking, Sterile barrier, MDR Annex VI",
+    "negative_constraints": "Nur Umkarton reicht, Direktmarkierung nie nötig"
+  },
+  {
+    "id": "GMP-002",
+    "domain": "EU GMP",
+    "sub_domain": "Personnel Hygiene",
+    "difficulty": "Junior",
+    "question": "Ein Mitarbeiter in der Sterilproduktion (Grade B) trägt Make-up und Schmuck unter der Reinraumkleidung. Die Kleidung deckt alles ab. Ist das zulässig gemäß Annex 1?",
+    "golden_answer_core_fact": "Nein. In Grade A/B Bereichen sind Schmuck und Make-up (Partikelquellen) strikt verboten, unabhängig von der Abdeckung, da das Risiko der Partikelabgabe (Shedding) durch Mikrobewegungen besteht.",
+    "required_keywords_or_citations": "Annex 1, Contamination Control, No Jewelry/Make-up, Particle Shedding",
+    "negative_constraints": "Erlaubt wenn abgedeckt, Nur in Grade A verboten"
+  }
+]
